@@ -63,10 +63,8 @@ section{padding:70px 0}.light{background:var(--white);color:#101319}.section-tit
     <p>Popište nám, co chystáte. Ozveme se a domluvíme další podrobnosti.</p>
     <p><strong>Telefon:</strong> <a href="tel:+420770125303">770 125 303</a></p>
     <p><strong>Působnost:</strong> Strakonice a okolí – další místa po domluvě</p>
-    <p><strong>E-mail:</strong>
- <a href="mailto:podiumstrakonice@gmail.com">podiumstrakonice@gmail.com</a></p>
- <p><strong>E-mail 2:</strong>
- <a href="mailto:lustig0265@gmail.com">lustig0265@gmail.com</a></p>
+    <p><strong>E-mail:</strong> <a href="mailto:podiumstrakonice@gmail.com">podiumstrakonice@gmail.com</a></p>
+    <p><strong>Další e-mail:</strong> <a href="mailto:lustig0265@gmail.com">lustig0265@gmail.com</a></p>
   </div>
   <form class="form" action="mailto:" method="post" enctype="text/plain" onsubmit="return sendInquiry(event)">
     <h3 style="margin:0">Nezávazná poptávka</h3>
@@ -77,7 +75,7 @@ section{padding:70px 0}.light{background:var(--white);color:#101319}.section-tit
     <label for="date">Termín a místo</label><input id="date" name="Termín a místo" placeholder="Např. datum a obec">
     <label for="message">Co potřebujete zajistit? *</label><textarea id="message" name="Poptávka" required placeholder="Pódium, ozvučení, světla, přibližný počet návštěvníků…"></textarea>
     <button class="btn" type="submit">Připravit poptávku ↗</button>
-    <p class="small">Tento ukázkový formulář zatím připraví zprávu ve vašem e-mailovém programu. Pro skutečné odesílání z webu bude potřeba doplnit e-mail nebo formulářovou službu.</p>
+    <p class="small">Po kliknutí se otevře váš e-mailový program s připravenou poptávkou na podiumstrakonice@gmail.com a s kopií na lustig0265@gmail.com. Zprávu pak stačí odeslat.</p>
   </form>
 </div></section>
 </main>
@@ -90,9 +88,7 @@ function sendInquiry(e){
   const fields=[...new FormData(f).entries()].map(([k,v])=>k+': '+v).join('\\n');
   const subject=encodeURIComponent('Poptávka – Mobilní pódium Strakonice');
   const body=encodeURIComponent(fields);
-  alert('Ukázkový web: formulář je připraven. Pro odeslání je potřeba doplnit kontaktní e-mail do kódu webu.');
-  // Replace DOPLNIT_EMAIL with the business email before publishing.
-  window.location.href='mailto:DOPLNIT_EMAIL?subject='+subject+'&body='+body;
+  window.location.href='mailto:podiumstrakonice@gmail.com?cc=lustig0265@gmail.com&subject='+subject+'&body='+body;
   return false;
 }
 </script>
