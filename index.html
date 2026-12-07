@@ -66,7 +66,10 @@ section{padding:70px 0}.light{background:var(--white);color:#101319}.section-tit
     <p><strong>E-mail:</strong> <a href="mailto:podiumstrakonice@gmail.com">podiumstrakonice@gmail.com</a></p>
     <p><strong>Další e-mail:</strong> <a href="mailto:lustig0265@gmail.com">lustig0265@gmail.com</a></p>
   </div>
- <form class="form" action="https://formsubmit.co/podiumstrakonice@gmail.com" method="POST">
+<form class="form" action="https://formsubmit.co/podiumstrakonice@gmail.com" method="POST">
+<input type="hidden" name="_cc" value="lustig0265@gmail.com">
+<input type="hidden" name="_subject" value="Nová poptávka - Mobilní pódium Strakonice">
+<input type="hidden" name="_template" value="table">
 <input type="hidden" name="_cc" value="lustig0265@gmail.com">
 <input type="hidden" name="_subject" value="Nová poptávka - Mobilní pódium Strakonice">
 <input type="hidden" name="_template" value="table">
@@ -74,8 +77,8 @@ section{padding:70px 0}.light{background:var(--white);color:#101319}.section-tit
     <label for="name">Jméno / firma *</label><input id="name" name="Jméno / firma" required>
     <label for="phone">Telefon *</label><input id="phone" name="Telefon" type="tel" required>
     <label for="email">E-mail</label><input id="email" name="E-mail" type="email">
-    <label for="event">Typ akce</label><select id="event" name="Typ akce"><option>Vyberte typ akce</option><option>Koncert / festival</option><option>Obecní slavnost</option><option>Firemní akce</option><option>Soukromá oslava</option><option>Jiné</option></select>
-    <label for="date">Termín a místo</label><input id="date" name="Termín a místo" placeholder="Např. datum a obec">
+  <button class="btn" type="submit">Odeslat poptávku ↗</button>
+    <p class="small">Poptávka bude odeslána přímo na náš e-mail.</p>
     <label for="message">Co potřebujete zajistit? *</label><textarea id="message" name="Poptávka" required placeholder="Pódium, ozvučení, světla, přibližný počet návštěvníků…"></textarea>
     <button class="btn" type="submit">Připravit poptávku ↗</button>
     <p class="small">Po kliknutí se otevře váš e-mailový program s připravenou poptávkou na podiumstrakonice@gmail.com a s kopií na lustig0265@gmail.com. Zprávu pak stačí odeslat.</p>
